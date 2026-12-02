@@ -1,0 +1,94 @@
+:root {
+    --primary-pink: #ffb7c5;
+    --dark-pink: #e08b9d;
+    --soft-bg: #fff5f7;
+    --text-color: #555555;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif, Arial;
+    background-color: var(--soft-bg);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--white);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--primary-pink);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--dark-pink);
+    text-decoration: none;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--dark-pink);
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ffe6eb, #ffb7c5);
+    color: #664d54;
+}
+
+.btn-cute {
+    background-color: var(--dark-pink);
+    color: var(--white);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-cute:hover {
+    background-color: #c97587;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--white);
+    border-top: 1px solid #eee;
+    font-size: 14px;
+}

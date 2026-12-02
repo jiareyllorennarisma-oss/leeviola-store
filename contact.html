@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | LEEVIOLA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">🌸 LEEVIOLA</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section style="padding: 40px; max-width: 600px; margin: auto;">
+        <h2 style="color: #e08b9d; text-align: center;">Get in Touch & AI Assistant</h2>
+        
+        <!-- Contact Form -->
+        <form style="display: flex; flex-direction: column; gap: 15px; background: #fff; padding: 20px; border-radius: 15px;">
+            <input type="text" placeholder="Your Name" required style="padding: 10px; border-radius: 8px; border: 1px solid #ccc;">
+            <input type="email" placeholder="Your Email" required style="padding: 10px; border-radius: 8px; border: 1px solid #ccc;">
+            <textarea placeholder="Your Message" rows="4" required style="padding: 10px; border-radius: 8px; border: 1px solid #ccc;"></textarea>
+            <button type="submit" class="btn-cute">Send Message</button>
+        </form>
+
+        <!-- Interactive AI Chatbot Widget -->
+        <div style="margin-top: 40px; background: #fff; padding: 20px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+            <h3 style="color: #e08b9d;">💬 Leevi AI Assistant</h3>
+            <div id="chat-box" style="height: 150px; border: 1px solid #eee; border-radius: 8px; padding: 10px; overflow-y: scroll; font-size: 14px; margin-bottom: 10px;">
+                <p><strong>Leevi AI:</strong> Hello! Looking for doll shoes or high heels today? Ask me anything!</p>
+            </div>
+            <input type="text" id="chat-input" placeholder="Type a question..." style="width: 70%; padding: 8px; border-radius: 8px; border: 1px solid #ccc;">
+            <button class="btn-cute" onclick="sendChat()" style="padding: 8px 15px;">Send</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 LEEVIOLA. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
