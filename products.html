@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Collection | LEEVIOLA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">🌸 LEEVIOLA</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <h2 style="text-align:center; margin-top: 40px; color: #e08b9d;">Our Exquisite Footwear</h2>
+    
+    <div class="product-grid" id="product-container">
+        <!-- Products will load dynamically via script.js -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2" alt="High Heels">
+            <h3>Blush Pink Stilettos</h3>
+            <p>₱1,499.00</p>
+            <button class="btn-cute" onclick="openCheckout('Blush Pink Stilettos', 1499)">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1535043934128-cf0b28d52f95" alt="Doll Shoes">
+            <h3>Bowtie Velvet Doll Shoes</h3>
+            <p>₱899.00</p>
+            <button class="btn-cute" onclick="openCheckout('Bowtie Velvet Doll Shoes', 899)">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1" alt="Sandals">
+            <h3>Pearl Strappy Sandals</h3>
+            <p>₱799.00</p>
+            <button class="btn-cute" onclick="openCheckout('Pearl Strappy Sandals', 799)">Buy Now</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal / Payment Section -->
+    <div id="checkout-modal" style="display:none; text-align:center; padding:20px; background:#fff; margin:20px auto; max-width:400px; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <h3>Complete Your Order</h3>
+        <p id="selected-product-text"></p>
+        <p><strong>Scan GCash QR Code to Pay[cite: 1]:</strong></p>
+        <img src="gcash-qr.jpeg.jpe" alt="GCash QR Code" style="width:200px; border-radius:10px;">
+        <p style="font-size: 12px; color: #666;">Account Name: JA*E P. | Mobile: +63 918 644 ****[cite: 1]</p>
+        <button class="btn-cute" onclick="submitOrder()">I Have Paid</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 LEEVIOLA. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
