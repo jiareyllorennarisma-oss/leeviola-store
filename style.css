@@ -1,94 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
 :root {
-    --primary-pink: #ffb7c5;
-    --dark-pink: #e08b9d;
-    --soft-bg: #fff5f7;
-    --text-color: #555555;
-    --white: #ffffff;
+  --bg-cream: #FFF9FA;
+  --surface-white: #FFFFFF;
+  --pink-primary: #E87A90;
+  --pink-hover: #D46279;
+  --pink-soft: #FCE8EC;
+  --text-dark: #2D2226;
+  --text-muted: #6E5D63;
+  --border-blush: #F3D5DC;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: 'Poppins', sans-serif, Arial;
-    background-color: var(--soft-bg);
-    color: var(--text-color);
-    margin: 0;
-    padding: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-header {
-    background-color: var(--white);
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 2px solid var(--primary-pink);
+/* Header & Navigation */
+header, nav {
+  background-color: var(--surface-white);
+  border-bottom: 1px solid var(--border-blush);
+  padding: 1rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
-.logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: var(--dark-pink);
-    text-decoration: none;
+header a:first-child {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-decoration: none;
+  letter-spacing: 0.04em;
 }
 
-nav a {
-    margin: 0 15px;
-    text-decoration: none;
-    color: var(--text-color);
-    font-weight: 600;
+nav a, header nav a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-left: 1.5rem;
+  transition: color 0.2s ease;
 }
 
-nav a:hover {
-    color: var(--dark-pink);
+nav a:hover, header nav a:hover {
+  color: var(--pink-primary);
 }
 
-.hero {
-    text-align: center;
-    padding: 60px 20px;
-    background: linear-gradient(135deg, #ffe6eb, #ffb7c5);
-    color: #664d54;
+/* Hero Section */
+main, .hero {
+  flex: 1;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
-.btn-cute {
-    background-color: var(--dark-pink);
-    color: var(--white);
-    padding: 10px 25px;
-    border: none;
-    border-radius: 20px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: 0.3s;
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+  line-height: 1.2;
 }
 
-.btn-cute:hover {
-    background-color: #c97587;
+main p, .hero p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 540px;
+  margin-bottom: 2rem;
 }
 
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    padding: 40px;
+/* Shop Collection CTA Button */
+main a, .hero a, .btn-primary {
+  display: inline-block;
+  background-color: var(--pink-primary);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.85rem 2rem;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(232, 122, 144, 0.28);
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-.product-card {
-    background: var(--white);
-    border-radius: 15px;
-    padding: 15px;
-    text-align: center;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+main a:hover, .hero a:hover, .btn-primary:hover {
+  background-color: var(--pink-hover);
+  transform: translateY(-2px);
 }
 
-.product-card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
+/* Footer */
 footer {
-    text-align: center;
-    padding: 20px;
-    background-color: var(--white);
-    border-top: 1px solid #eee;
-    font-size: 14px;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-blush);
+  background-color: var(--surface-white);
 }
